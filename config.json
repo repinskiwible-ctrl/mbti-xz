@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "sprout-mbti-zodiac-career",
+  "site": {
+    "title": "星芽 · MBTI × 星座职业指南",
+    "subtitle": "把性格，\n长成方向。",
+    "description": "28 道工作与日常的直觉题，配上你的太阳星座。\n看清自己的闪光点，也看见更适合发力的职业舞台。",
+    "disclaimer": "「星芽」是受 MBTI 启发的趣味自我探索，不是官方 MBTI 测评，也不构成心理诊断或职业测评。星座解读仅供娱乐参考，职业选择请结合你的真实兴趣、能力、经历与现实条件。全部作答只保存在这台设备的浏览器里，不会上传。",
+    "resultIntro": "你的职业星图 · CAREER CONSTELLATION",
+    "startLabel": "开启我的职业星图",
+    "themeColor": "#10A486"
+  },
+  "settings": {
+    "scalePoints": 5,
+    "scaleLabels": [
+      "完全不像我",
+      "不太像我",
+      "说不准",
+      "比较像我",
+      "非常像我"
+    ],
+    "perPage": 4,
+    "selection": "all",
+    "perPole": 4,
+    "shuffle": false,
+    "showEditor": false
+  },
+  "dimensions": [
+    {
+      "id": "energy",
+      "name": "能量来源",
+      "role": "main",
+      "tiePoleId": "introversion",
+      "poles": [
+        {
+          "id": "extraversion",
+          "code": "E",
+          "name": "外倾续航",
+          "description": "和人交流、在互动里推进事情，常常让你更有能量。你习惯边说边想，也容易从外部反馈里找到下一步。"
+        },
+        {
+          "id": "introversion",
+          "code": "I",
+          "name": "内倾蓄能",
+          "description": "独处和安静思考能帮你充电。你更愿意先把想法在心里理清，再带着准备充分的表达参与交流。"
+        }
+      ]
+    },
+    {
+      "id": "information",
+      "name": "信息雷达",
+      "role": "main",
+      "tiePoleId": "intuition",
+      "poles": [
+        {
+          "id": "sensing",
+          "code": "S",
+          "name": "实感落地",
+          "description": "你相信看得见、摸得着的信息，喜欢从具体事实、步骤和案例出发，把想法落到可操作的地方。"
+        },
+        {
+          "id": "intuition",
+          "code": "N",
+          "name": "直觉联想",
+          "description": "你自然关注模式、可能性和言外之意，喜欢从细节跳到更大的图景，探索事情还可以怎样。"
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "决策罗盘",
+      "role": "main",
+      "tiePoleId": "feeling",
+      "poles": [
+        {
+          "id": "thinking",
+          "code": "T",
+          "name": "逻辑校准",
+          "description": "做判断时，你习惯先看事实、规则和一致性，把标准和依据摆清楚，再作决定。"
+        },
+        {
+          "id": "feeling",
+          "code": "F",
+          "name": "价值共情",
+          "description": "做判断时，你会留意每个人的感受与价值取向，希望决定不只说得通，也能让人心里过得去。"
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "name": "行动节奏",
+      "role": "main",
+      "tiePoleId": "perceiving",
+      "poles": [
+        {
+          "id": "judging",
+          "code": "J",
+          "name": "计划推进",
+          "description": "你喜欢先明确目标和节点，让事情按节奏向前。清单、计划和提前准备会给你安心感。"
+        },
+        {
+          "id": "perceiving",
+          "code": "P",
+          "name": "弹性探索",
+          "description": "你更喜欢保留选择，在行动中调整方向。新鲜的变化和灵活的空间，往往能激活你的创造力。"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "讨论新项目时，我常常一边说，一边把想法理清楚。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q02",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "接手新任务时，我会先确认具体要求、步骤和交付标准。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q03",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "看到伙伴状态不好，我很难只谈任务，而不先关心他怎么了。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q04",
+      "dimensionId": "rhythm",
+      "poleId": "judging",
+      "text": "同时有几件事要做时，我喜欢先排好顺序再动手。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q05",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "热闹的交流会结束后，我通常需要一段安静时间才能恢复电量。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q06",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "看到一个现象，我常常会想：它背后有没有更大的规律？",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q07",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "团队意见冲突时，我会先比较哪一方的依据更站得住。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q08",
+      "dimensionId": "rhythm",
+      "poleId": "perceiving",
+      "text": "我喜欢保留一些临时起意的空间，不想把每天排得太满。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q09",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "和不同的人交换意见，比一个人闷头想更容易让我来劲。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q10",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "讨论方案时，我更容易被“未来可能变成什么样”打动。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q11",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "给朋友提建议时，我通常先分析问题出在哪，再谈怎么解决。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q12",
+      "dimensionId": "rhythm",
+      "poleId": "judging",
+      "text": "出门前把行程和物品准备好，会让我玩得更安心。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q13",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "比起当场发言，我更愿意先把想法整理好，再给出有准备的表达。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q14",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "我更容易被真实案例和具体数据说服，而不是漂亮的大概念。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q15",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "做重要决定前，我会认真想想它会给身边的人带来什么感受。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q16",
+      "dimensionId": "rhythm",
+      "poleId": "perceiving",
+      "text": "任务卡住时，我往往先换个方法试试，而不是立刻退回原计划。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q17",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "在团队里，我常常是主动把大家拉进对话的那个人。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q18",
+      "dimensionId": "information",
+      "poleId": "intuition",
+      "text": "我常会从一个不起眼的小细节，联想到完全不同的新点子。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q19",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "即使不太喜欢一个人，我也会承认他提出的合理观点。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q20",
+      "dimensionId": "rhythm",
+      "poleId": "judging",
+      "text": "截止日期之前，我通常会留出提前完成的时间。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q21",
+      "dimensionId": "energy",
+      "poleId": "introversion",
+      "text": "当问题比较复杂时，我倾向于先独自想清楚，再听取别人的意见。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q22",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "学新东西时，我喜欢先照着清晰的步骤做一遍，再考虑怎么变化。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q23",
+      "dimensionId": "decision",
+      "poleId": "feeling",
+      "text": "即使一个方案在逻辑上成立，如果会让团队很受伤，我也会重新权衡。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q24",
+      "dimensionId": "rhythm",
+      "poleId": "perceiving",
+      "text": "我常常在临近截止时反而更有灵感，能把事情一下子推进。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q25",
+      "dimensionId": "energy",
+      "poleId": "extraversion",
+      "text": "连续独处很久以后，我会想找人聊聊，重新找回状态。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q26",
+      "dimensionId": "information",
+      "poleId": "sensing",
+      "text": "我常常能注意到别人衣服、桌面或环境里具体的小变化。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q27",
+      "dimensionId": "decision",
+      "poleId": "thinking",
+      "text": "做决定时，我宁愿听到直接但有点扎心的真话。",
+      "weight": 1,
+      "required": false
+    },
+    {
+      "id": "q28",
+      "dimensionId": "rhythm",
+      "poleId": "judging",
+      "text": "如果计划突然改变，我的第一反应是赶紧重新排一遍安排。",
+      "weight": 1,
+      "required": false
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-intj",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "rhythm": "judging"
+      },
+      "name": "远见建筑师",
+      "text": "你习惯先看全局，再决定第一步怎么走。面对复杂任务，你会自动寻找规律、搭起框架，把模糊的想法一步步变成可执行的计划。你不太容易被一时的热闹带偏，更相信长期有效的判断。\n\n在工作中，清晰的目标、足够的思考空间和真实的决策权，会让你发挥得很好。需要留意的是，别人不一定能跟上你的脑内推演；把“为什么这样做”讲出来，你的好想法会更容易落地。"
+    },
+    {
+      "id": "profile-intp",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "rhythm": "perceiving"
+      },
+      "name": "逻辑探险家",
+      "text": "你像一个随身带着“为什么”的人。遇到现象，你不太满足于表面的解释，会顺着逻辑往下挖，直到把它拆成自己能理解的结构。你也常常从两个看似无关的点之间，发现别人没注意到的连接。\n\n工作中的自由度和问题的新鲜感，对你很重要。给你一段时间沉浸在难题里，你往往能提出很有价值的解法。记得给思考设一个交付节点：先把小样做出来，再继续优化，想法才有机会真正影响现实。"
+    },
+    {
+      "id": "profile-entj",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "rhythm": "judging"
+      },
+      "name": "目标领航员",
+      "text": "你习惯从目标倒推路径，也很容易看见一盘棋里最关键的那几步。面对复杂局面，你愿意站出来做决定、调动资源，把大家从“讨论很多”带到“真的做成”。挑战越大，你往往越有精神。\n\n清晰的权责、能干成事的环境，会让你的领导力自然显现。与你合作的人需要知道目标是什么、自己负责哪一块。若能在推进时多留一点空间听不同意见，你会少走弯路，也会赢得更长久的信任。"
+    },
+    {
+      "id": "profile-entp",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "thinking",
+        "rhythm": "perceiving"
+      },
+      "name": "灵感破局者",
+      "text": "你脑内的点子常常比手速还快，擅长从常识的反面、别人没想过的角度找到突破口。讨论对你来说不只是交换意见，更是把想法越辩越清楚的过程。你很容易带动气氛，也愿意接受新事物。\n\n新鲜感和自主空间是你的燃料。让你从零发起一件事、重新设计玩法，往往比按部就班更来劲。你的功课不在“想得够不够多”，而在“选哪一个、做多深”。给灵感配一个截止时间，会让你的聪明更有分量。"
+    },
+    {
+      "id": "profile-infj",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "rhythm": "judging"
+      },
+      "name": "意义引路人",
+      "text": "你对人和关系里的细微信号很敏感，常常能听到一句话背后没说出口的需要。你不一定话最多，但对“这件事有什么意义”有自己的坚持。一旦找到认同的方向，你愿意安静而持久地投入。\n\n工作中，意义感和真诚的关系对你很重要。你适合那些能看见人的成长、能推动长期改变的事情。也请记得，你不需要为所有人的情绪负责；把边界说清楚，反而能让你走得更稳、更远。"
+    },
+    {
+      "id": "profile-infp",
+      "match": {
+        "energy": "introversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "rhythm": "perceiving"
+      },
+      "name": "灵感造梦师",
+      "text": "你内心像有一片丰沛的原野，装着画面、故事和很多“如果”。你对人的情绪有细腻的体会，也很在意一件事是否符合自己的价值观。你未必喜欢成为焦点，但对自己认同的东西，可以非常认真。\n\n如果工作能表达真实的你，又不会用僵硬的比较催着你跑，你往往能做出有温度、有个人风格的东西。你的灵感需要一个出口：从一段文字、一张图或一个小作品开始，让想法被看见，它会带你走得更远。"
+    },
+    {
+      "id": "profile-enfj",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "rhythm": "judging"
+      },
+      "name": "成长点燃者",
+      "text": "你能很快感觉到一个团队的气氛，也常常是那个把大家连接起来的人。你相信人有成长的可能，愿意花时间鼓励、协调、陪别人找到自己的节奏。你说话有感染力，做事也愿意承担责任。\n\n对你来说，有温度、有意义、能看见他人成长的舞台很有吸引力。你适合站在人和目标的交界处，让一群人走得更远。只是别忘了：先照顾好自己的电量，你不需要为每个人的情绪负责。"
+    },
+    {
+      "id": "profile-enfp",
+      "match": {
+        "energy": "extraversion",
+        "information": "intuition",
+        "decision": "feeling",
+        "rhythm": "perceiving"
+      },
+      "name": "灵感点火者",
+      "text": "你像一个自带火花的人，很容易对新的人、新的点子产生兴趣，也很会把这种兴奋传递出去。你擅长在不同的人和领域之间搭桥，让原本不相关的东西碰到一起，生出好玩的新可能。\n\n自由、变化和意义感，是让你投入工作的关键。你适合那些能不断与人连接、尝试新表达、推动新想法的事情。真正让你走得更远的，不是再多一个点子，而是选中一个值得的方向，陪它走过最不新鲜的那一段。"
+    },
+    {
+      "id": "profile-istj",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "rhythm": "judging"
+      },
+      "name": "秩序守望者",
+      "text": "你身上有一种让人安心的可靠感。答应的事，你会记在心上；复杂的流程，你愿意一条条理清楚，让它们在时间里稳定运转。你重视事实、经验和责任，不喜欢空口画饼，更相信把眼前的事做好。\n\n清晰的标准、可预期的节奏，会让你发挥出很高的执行力和专业度。你往往是一个团队里不显眼却离不开的底座。面对新变化时，不妨先留一小块低风险的试验田，让可靠的经验继续为你的成长护航。"
+    },
+    {
+      "id": "profile-isfj",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "rhythm": "judging"
+      },
+      "name": "温柔守护者",
+      "text": "你常能注意到别人没说出口的小需要：谁今天状态不太好，哪一步容易让人为难。你不太抢风头，却会在关键处把事情补上，用耐心和责任感让身边的人感到踏实。对你来说，承诺不是一句客气话。\n\n在稳定、有人情味的环境里，你能把服务、支持和细节做到很高水准。你也值得被好好照顾：练习表达自己的偏好，不必总把“都可以”放在前面。你的需要并不麻烦，它们也应该被听见。"
+    },
+    {
+      "id": "profile-estj",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "rhythm": "judging"
+      },
+      "name": "高效执行官",
+      "text": "你很擅长把“我们应该做点什么”变成“谁在什么时候完成什么”。目标一清楚，你的行动力就会跟上来：排顺序、分任务、盯进度，遇到问题也愿意站出来解决。你重效率、讲实际，不太喜欢含糊其辞。\n\n在有明确目标和标准的团队里，你常常是让人放心的推进器。规则和流程能帮你稳住局面，不过它们最终是为事情服务。给不同的做事方式留一点空间，你的执行力会加上一层让人愿意追随的弹性。"
+    },
+    {
+      "id": "profile-esfj",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "rhythm": "judging"
+      },
+      "name": "温暖连接者",
+      "text": "你很容易感受到一个空间里的气氛，也常常自然地承担起“让大家都好相处”的角色。你记得别人的喜好，愿意庆祝、安慰、张罗，把一群人的关系照顾得热乎乎的。你对承诺和责任感也很看重。\n\n在人际互动多、反馈及时的环境里，你既能做成事，也能让过程有温度。你在意别人的评价，这是你的体贴，也可能成为压力。记得把别人的声音和自己的感受放在同一张桌子上，你不需要让所有人都满意。"
+    },
+    {
+      "id": "profile-istp",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "rhythm": "perceiving"
+      },
+      "name": "冷静拆解师",
+      "text": "你不太爱把时间花在空谈上，更相信亲手试过的东西。遇到麻烦，你会先观察、上手、拆开看看，在真实反馈里迅速找到关键点。你往往很冷静，不喜欢被过度管理，也不太爱表现自己。\n\n给你一块能自己发挥的空间，再加上具体、有挑战的问题，你会做得非常利落。你的能力在实战里最明显；如果能让合作的人及时了解你的进度和想法，他们也会更信任你的判断。"
+    },
+    {
+      "id": "profile-isfp",
+      "match": {
+        "energy": "introversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "rhythm": "perceiving"
+      },
+      "name": "美感生活家",
+      "text": "你对生活里的颜色、质地和氛围很敏感，常常能在一件小事里发现让人心动的瞬间。你不喜欢被催促或硬拽着走，更愿意按照自己的节奏，把在乎的事做得真诚、有自己的味道。\n\n能动手创造、能传递美好的环境，会让你安静地发光。你不需要变成很强势的人，也能用作品和行动影响别人。遇到分歧时，试着把“我不太舒服”说成更具体的需要，你的声音会被更多人听见。"
+    },
+    {
+      "id": "profile-estp",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "thinking",
+        "rhythm": "perceiving"
+      },
+      "name": "现场行动派",
+      "text": "你是在现场比在计划书里更有光彩的人。面对突发状况，你往往反应很快，能迅速判断什么有用，然后直接上手试。你喜欢真实的挑战和即时的反馈，不怕碰壁，也不太容易被一次失败困住。\n\n快节奏、有变化、有明确结果的环境，会让你如鱼得水。你擅长在不确定里打开局面；如果能在向前冲之前多考虑一步风险，你的行动力会更有方向，也更容易得到团队的长久支持。"
+    },
+    {
+      "id": "profile-esfp",
+      "match": {
+        "energy": "extraversion",
+        "information": "sensing",
+        "decision": "feeling",
+        "rhythm": "perceiving"
+      },
+      "name": "活力体验官",
+      "text": "你身上有一种很直接的感染力：开心就笑，喜欢就靠近，也愿意把好玩的东西分享给周围的人。你对当下的体验很敏锐，知道怎么让气氛轻松起来，让人愿意加入。你更喜欢真实地做，而不是只坐着想。\n\n和人互动、能看到即时反馈的环境，会让你特别有能量。你适合把体验、表达和温暖带给别人的事。记得也为那些需要慢慢积累的目标留一点固定时间，你的热情就能不只照亮当下，也照亮更远的以后。"
+    }
+  ],
+  "credits": {
+    "original": {
+      "name": "@某bit · moubit/mbti-maker",
+      "url": "https://github.com/moubit/mbti-maker",
+      "visible": true
+    },
+    "project": {
+      "name": "星芽 STARSPROUT",
+      "url": "",
+      "visible": true
+    }
+  }
+}
