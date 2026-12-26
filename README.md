@@ -4,7 +4,7 @@
 
 把 **4 维工作人格倾向 × 12 太阳星座视角**，变成一份明朗、清新的职业灵感星图。
 
-**在线体验：<https://repinskiwible-ctrl.github.io/MBTI-XZ/>**
+**在线体验：<https://repinskiwible-ctrl.github.io/mbti-xz/>**
 
 ## 预览
 
@@ -46,7 +46,7 @@
 
 ### 在线访问
 
-打开 **<https://repinskiwible-ctrl.github.io/MBTI-XZ/>**。
+打开 **<https://repinskiwible-ctrl.github.io/mbti-xz/>**。
 
 ### 下载后离线打开
 
